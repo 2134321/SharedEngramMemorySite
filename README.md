@@ -1,4 +1,4 @@
-# Rosetta Memory
+# Universal Engram Memory
 
 Three frozen language models with different tokenizers and architectures share one writable memory.
 One model writes new facts into it, and the other two can then answer questions about those facts.
